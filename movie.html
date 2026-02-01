@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Movies</title>
+    <link rel="stylesheet" href="movie.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header class="header">
+        <h1>🎬 Movie Library</h1>
+
+        <!-- Header Actions -->
+        <div class="header-actions">
+            <!-- Search -->
+            <div class="search-box">
+                <input type="text" id="movieName" placeholder="Search movies...">
+                <button onclick="searchMovie()">Search</button>
+            </div>
+
+            <!-- Sort -->
+            <div class="controls">
+                <select onchange="sortMovies(this.value)">
+                    <option value="">Sort By</option>
+                    <option value="year">Year</option>
+                    <option value="rating">IMDb Rating</option>
+                </select>
+            </div>
+
+            <!-- Watchlist Button -->
+            <button onclick="goToWatchlist()" class="watchlist-btn">
+                ❤️ My Watchlist
+            </button>
+        </div>
+    </header>
+
+    <!-- Movie Results -->
+    <div id="result"></div>
+
+    <!-- Movie Details Modal -->
+    <div id="movieModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">×</span>
+            <div id="movieDetails"></div>
+        </div>
+    </div>
+
+    <!-- Script -->
+    <script src="movie.js"></script>
+</body>
+</html>
